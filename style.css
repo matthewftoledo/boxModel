@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.example {
+    border: 10px solid rgb(253, 195, 19);
+    padding: 50px;
+    margin: 60px;
+}
